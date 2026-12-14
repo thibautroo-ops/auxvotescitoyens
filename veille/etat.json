@@ -1,512 +1,516 @@
 {
  "pages": {
   "https://anasse2027.fr/programme": {
-   "sha256_texte": "b6ff717903d31a9a32973ba7215043f7352be7acc6fb89bc8271a4d1f8f6b467",
-   "vu": "2026-12-07"
+   "sha256_texte": "31a0affd89aee3af5d690e355a430ee4ecf7a3df6a034b89c36999fc4e49d95f",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme": {
-   "sha256_texte": "c93d8d94e1209c6b0c72c622b1b5da9dc1b6bf6fd9642058efee611dcc8dd787",
-   "vu": "2026-12-07"
+   "sha256_texte": "e46a58b7862a255ff44c9bc11303b5d5f0fc4c032a40ce9f37d30a687e628080",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/dette-de-letat": {
-   "sha256_texte": "4099b605a084d57a6c02a2ea2d22125053be118f3af59afcfbb8b34230e5feaf",
-   "vu": "2026-12-07"
+   "sha256_texte": "3675a31c1245c9722354d8db19b8aba68da1a0b1967b3bf5441d13f8e2412f49",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/dette-ecologique": {
-   "sha256_texte": "b72cf4b3868a69006a5a9ae3f93e727baedbe7fc733e2bb3c0eccd714d4fad63",
-   "vu": "2026-12-07"
+   "sha256_texte": "0ab2680f699224b6d37ad20a40a5cdbd969f0f8c87265bd0236b2ab0c80e5081",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/education": {
-   "sha256_texte": "b909496f4045d2263dcac95041c96d4a93f2e5f40f54596a826f2862e17a88ad",
-   "vu": "2026-12-07"
+   "sha256_texte": "c307a7134650d8094448aac518c1729ab7737769a0320b099cabefd57eb3fa8e",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/frontieres": {
-   "sha256_texte": "acd262ad27ef3de66e716ab7a9529dabc27a1fe0ab1b72a0f48583ba9457ddc6",
-   "vu": "2026-12-07"
+   "sha256_texte": "643aba7025b7234724f3636d18250b9b70ef30fcdd673e519fea4cc1a6eb673b",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/intelligence-artificielle": {
-   "sha256_texte": "3b95f329672851ce1648194dd30e3e9b2ff40fd69f670e1fe3268f3f104d044c",
-   "vu": "2026-12-07"
+   "sha256_texte": "d5550563a7cfa99f3b34f1c2764706dc395acdaafa025508efa790b297bc14d2",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/aide-professionnels-vehicule": {
-   "sha256_texte": "67d84f31567bff819ce8dc960e32be3fd05991cdf7a8eb867825ca87b95b191d",
-   "vu": "2026-12-07"
+   "sha256_texte": "e5413a24cb57c50a8bc6515f8e9127d1ee17a71ca0620d0eccb90137c84bfdca",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes": {
-   "sha256_texte": "b14873194f89d7b11d7313b6ce3c0269cb6dd320c493f73cfa540189a5d41d50",
-   "vu": "2026-12-07"
+   "sha256_texte": "68d487fa1512d265d72a5b6fe6b2caa17b3fb7c770a750335c8ff19a7c9c87e0",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/amende-des-le-premier-acte-maltraitance": {
-   "sha256_texte": "d489eaedf0655e594bca77ce4e8404a01efe3ad44d85c921318d1fe8c62bc87b",
-   "vu": "2026-12-07"
+   "sha256_texte": "0b88e4f4eb83cf7d422062c4aeedec93aaffe14a09013eb45ae33294f29bd255",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/amendes-majorees-saisie-vehicules": {
-   "sha256_texte": "c616d612965b3495437f26021abceddc0ce09f4cdb420da8a4f6ec0bdb67af28",
-   "vu": "2026-12-07"
+   "sha256_texte": "efee8f055f1bfa822be039757924730d99523cce51bfed5982a802e27ad71980",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/annee-passerelle": {
-   "sha256_texte": "3b36694e2ecb7a16d9685ecf733278f2806ac2309a81efbd3036aaec143ea834",
-   "vu": "2026-12-07"
+   "sha256_texte": "f1edc534fe1458435639510f3dc448c01235675df0fc27f631c09cb0fc5e83eb",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/assistant-medical-ia": {
-   "sha256_texte": "a765e794c0d46866fde6125988062c371dc924b732af500fb7bd5f934d290623",
-   "vu": "2026-12-07"
+   "sha256_texte": "3e14a66168cb1dd021afaec4090e0ebe5fbc543daf9eb342977a12dbcd78d246",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/attestation-honorabilite-mineurs": {
-   "sha256_texte": "9120cc53bedf9f019032062217caf34958659ff796de84fc46d91be7ea7e48d3",
-   "vu": "2026-12-07"
+   "sha256_texte": "d43b405b725895820f366872acaf17df78902ac0bd5dd81cf7016183647c514e",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/aucune-hausse-impots": {
-   "sha256_texte": "d435b3297d12894a2f311623f8a7564b9ae416fe74b63145ec2cb2db7e16d281",
-   "vu": "2026-12-07"
+   "sha256_texte": "957520df4588ff02ac75b3361d7508e97f4490ac11f5437c26af753c141059fc",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/audit-programmes-armement": {
-   "sha256_texte": "8a854447534440132479c1fe5906d7608b573de9bd4c5b5d77c3294de50cc325",
-   "vu": "2026-12-07"
+   "sha256_texte": "f67945fb28e2eaa701bf5550a06ba61f1aa2238691c3496f5650a46af052dab7",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/bareme-national-sanctions": {
-   "sha256_texte": "6b413173ad7d7db23f1e290b775bdf16b339d6f3c64783c496c03dddbd08c48e",
-   "vu": "2026-12-07"
+   "sha256_texte": "913747800a24346667046c3012b2fe9ce78ae75bb516fc8baf8785149ea77b91",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/big-bang-territorial": {
-   "sha256_texte": "b766c9f813f61e7b205cc59ac0ab15d29f6faf29b04b2c0d04a6f68c82575807",
-   "vu": "2026-12-07"
+   "sha256_texte": "013b0d8296414e63bc598d7997e8607820fd08158b1f035a6720dbfb33447b46",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau": {
-   "sha256_texte": "6568ab71ab9dfd293bd32ed84067d683e97a12fb7e2d20cc51f82992d753b9ff",
-   "vu": "2026-12-07"
+   "sha256_texte": "044cc9f2630c406229ccf1d41e9a5cd7a260d80d426323abc0bcb2b57f3835eb",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/brevet-obligatoire-entree-lycee": {
-   "sha256_texte": "0f2641c1e8655a8ad6d4af618cc990c18b475a19e94c2c2f160fb5d46d49973c",
-   "vu": "2026-12-07"
+   "sha256_texte": "13de5c3bc2fd85a9fe09120dbc987ff526bf9cc05a9b84ac2ec8361251346ea7",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/capitalisation-startups": {
-   "sha256_texte": "6a9acb9584ea3dfe2bfda1624263e9b46699c9f02bced307420225aa4bb9e2d0",
-   "vu": "2026-12-07"
+   "sha256_texte": "8cc98cac16425dd24fc0547c0e68d62d8cf8a8dbb721e2f229ea2ad7a0a4950d",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/carte-famille-monoparentale": {
-   "sha256_texte": "7f5070c6038e2ea53142041de90516dcc18945161c5b8bcf30231d7167e584e9",
-   "vu": "2026-12-07"
+   "sha256_texte": "66d5a1770c0f6c1f79d5fb614a3aec25c0451e07f0c82a3aae96f6dd779601ef",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins": {
-   "sha256_texte": "aa777ecaa362ffe3274eb2e6eef6f5ddcf90b5da29138a54a7b47e6a02dcaa56",
-   "vu": "2026-12-07"
+   "sha256_texte": "474cae78070f62416a2df5142660c2231f91cffa09da01b8aa5d7aebd6a5b42e",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/certificat-etudes-cm2": {
-   "sha256_texte": "1c3106262620139ed9208f7a94695368b9280f6ece6354382401020b7a9be26e",
-   "vu": "2026-12-07"
+   "sha256_texte": "517ebfd4764f57947478d4a52a1cd4e73d1def2082a0c8556cc941ba05c82c3c",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/clauses-miroir-systematiques": {
-   "sha256_texte": "01a1a45c25ab3d81889e370fce70c11bb7d869bfd8bca18887db11aae6f550ac",
-   "vu": "2026-12-07"
+   "sha256_texte": "08d14f1877c98778afcfc4f1fa5cda97cfafa4b27005906f83e1e1dee35fb397",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/climatisation-etablissements": {
-   "sha256_texte": "963dd3968ce16ce63093f451752265723d0d85900b15d408a32a1b357d4c8941",
-   "vu": "2026-12-07"
+   "sha256_texte": "10a0f7f1a005b646a64fb3d37518ba8d39f56e7f3470492812cfb746f62f3f84",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/commande-publique-defense": {
-   "sha256_texte": "d95da1c37b33940880de003927faab374da3a09d02ff3b8044f5561d5c0ffa55",
-   "vu": "2026-12-07"
+   "sha256_texte": "1c710a747bf3a7ebc50c249fa3f97847d075c490f9018e22dc1de3062d71ff17",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs": {
-   "sha256_texte": "546ae996dc6ff8a4ff4fafd3776f39853b71777b3637e81aefde62f3e52f8a26",
-   "vu": "2026-12-07"
+   "sha256_texte": "8c0a2192e049670981d6385057947c1d83dbe170330f042b13975f87c61556f2",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire": {
-   "sha256_texte": "47148e40a82753fdb0b4dfb678e809708e532d640ce02ad1648986284ba78f52",
-   "vu": "2026-12-07"
+   "sha256_texte": "9e936c4e0b940b09459842ee2c7e5b3752a74f26864a3bbab3ed6e6ee2f5f85d",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/constitution-du-travail": {
-   "sha256_texte": "7f6ca3b146943625cba79f6ab9f82407b7166cf437638e92b0b5a8bbb7e9e335",
-   "vu": "2026-12-07"
+   "sha256_texte": "e28ad8134cade9e14b3d375ebbdf0b7b1bad130b13551632b9f597ec67b095eb",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/contractualisation-pluriannuelle": {
-   "sha256_texte": "e750d73cfba0dffec99e2160ec2df9130d12f7f0443a431120cee6b8025a88ec",
-   "vu": "2026-12-07"
+   "sha256_texte": "08f1f1d320458eeb1ce236454fb386adad3dfc342a3fb68cdf9a10fe3579a0bd",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent": {
-   "sha256_texte": "2b2c56aa9be1b6335c7fa13933c141b92981a18d0c8cdc368acdbebb924d6b7c",
-   "vu": "2026-12-07"
+   "sha256_texte": "0584d5960b7429ac7ad0c8a730b8f6d7b2b1bd12e3b52d6e7816e2d6f1ebc246",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/defiscaliser-pensions-alimentaires": {
-   "sha256_texte": "ed02e03c05acd844b5c270fce3a79e7945f49a413ab965493cdca4e5f5a486e3",
-   "vu": "2026-12-07"
+   "sha256_texte": "9cf055bb6be969aa867ed186fed2223d9fe440e2b61ac97e8409c8936c70115f",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets": {
-   "sha256_texte": "f946d39cbec1cfe47fb9813c990e40f62b4f898a2522472cb09106f3db13d849",
-   "vu": "2026-12-07"
+   "sha256_texte": "1d21d42c8d00c40d6b24d922ba230dbdd2b521ec8fae1087d19f2634619c8105",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/delit-maintien-illicite": {
-   "sha256_texte": "28d47715b1fdaca04743fb94ce920fa2c9f15120b5ef8cefa955d65b8767cef9",
-   "vu": "2026-12-07"
+   "sha256_texte": "02f1e4616eb4ec6b7c994388e2b89ab523caec11031d6385699624da5448bad2",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/depistage-pfas-captages": {
-   "sha256_texte": "62d6f32081118b862ae1cb310e95490772037a2ba6782cf70b445942f24fcf31",
-   "vu": "2026-12-07"
+   "sha256_texte": "69fa45e76790dacd57d55fadcec50ffe95377c28b4cc0f73441f1224c944e689",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/diviser-par-deux-dependance-militaire": {
-   "sha256_texte": "12c77acb9eb0252e7b0087351663867203e40eda4998b96f67cc3376ae179dcc",
-   "vu": "2026-12-07"
+   "sha256_texte": "824b8511f42f35617420d26ca9c1a3d87a476ace93020fa94314638e90df20d2",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen": {
-   "sha256_texte": "d5c5dc11c0ac053369128742d001a021ad987f893053fb792265ddd5141077f0",
-   "vu": "2026-12-07"
+   "sha256_texte": "479f82c4bb6d7b061afa316fac1570843dd225ae95951d60be8af7c5fee44468",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/dossier-administratif-par-convoi": {
-   "sha256_texte": "b00cd5175fc71085dcc61b7e883c1000e832f0657bf2d6cf390c72587797ddf6",
-   "vu": "2026-12-07"
+   "sha256_texte": "d3d770a77aea58925c7154ec8cb65a1d22a10abbc954820ade7a4a77077a7b8f",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie": {
-   "sha256_texte": "5db14c6396e9599786dd56f40c5ad94717435365d0516e9cc66066c7257b6166",
-   "vu": "2026-12-07"
+   "sha256_texte": "2a46ece1e1f5c2a3e8ff8dc652c01b239def7d72d29e7a611230485e1109f53d",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation": {
-   "sha256_texte": "9dc229759b845425bad4465a61dd6636a14b26ff031a6f027075f947bbd19576",
-   "vu": "2026-12-07"
+   "sha256_texte": "9d10d432812ba8b1227fc0bfa7bf0e0b5e164ea27d9b72ccbbb64441fb458f87",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/droit-au-brut": {
-   "sha256_texte": "7c898d6bef08801bb75134d4c3877df5bda5bfe29437e7187819ffaf0cc7283c",
-   "vu": "2026-12-07"
+   "sha256_texte": "6c55553564fe5b78ae24a8aecf6151446025df673f2441f80abc60d73e877295",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/droit-au-repit": {
-   "sha256_texte": "2be75a4bc46ad6de32905f2222a0e70746950f457570674fa078eae802523ef4",
-   "vu": "2026-12-07"
+   "sha256_texte": "d40b383974c40b0db00c6ccbbca0cb5ee9dbcc17d0382123a26276111a0e452d",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial": {
-   "sha256_texte": "a1bf0773619335b316e44841957b640a36ab28b0591d59aa1cec53946aa3c9a6",
-   "vu": "2026-12-07"
+   "sha256_texte": "d5ec24f17578effa92a868e50ade1c001d55f2c5348c7cf557f50424b276a3d7",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/encadrer-ventes-animaux-en-ligne": {
-   "sha256_texte": "315a3d45f9240d7f3e218a22ef11becc4b56c5631cb1846e7e16f1d96a508ea8",
-   "vu": "2026-12-07"
+   "sha256_texte": "57edbf139c817248791394659002b36e0e6da7ae2a6908f91d783da791ee6747",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale": {
-   "sha256_texte": "42a5af49b45a054f8787164e88ca257864b9b533baa867fe5bc322d6eae03923",
-   "vu": "2026-12-07"
+   "sha256_texte": "97ee8d302a841613f290ae35081fce2dbd951593d42cf42fd59dd5e17752df94",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/extension-batiments-elevage": {
-   "sha256_texte": "63d4148dea5b6e0b41868cde18eac56ed917125d4ed5d74fcc153a4f3f8b77b3",
-   "vu": "2026-12-07"
+   "sha256_texte": "ee8ce93baf6bbfe0b2c178f283571ce1ecbfb41c4c5e8e479bed953d29c76cd8",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/facturation-tarif-camping": {
-   "sha256_texte": "eb5ba7572a89d3cc8470390fb2011d01041756d3952e653f1979af487013bf83",
-   "vu": "2026-12-07"
+   "sha256_texte": "5d9a84292e2f0b34fc4931cc06e68029e13a1c0f77e21f64a3944bfcc7bdc7ea",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/fichier-interdits-de-detention": {
-   "sha256_texte": "ff31961f50b7a6b59e4b857aae182122d21e8cb810649eeff0a8acb29f25bf99",
-   "vu": "2026-12-07"
+   "sha256_texte": "d781f5148dd0f313b9c9777240c5a6b806bb231f52001a1828633134dbb0a0a8",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/fiscalite-portage-foncier": {
-   "sha256_texte": "fe7409a15671afb7be834efcca2fb96b17d6e943f11c98978a131d63ad59f2d7",
-   "vu": "2026-12-07"
+   "sha256_texte": "00b5ee3ba0b9eab60d814b7836b94e43468fb071b89cc79c05480f750f4aa51f",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/fonds-investissement-defense": {
-   "sha256_texte": "9ef9b26f1b4a5a22be14f59e2add0b31e2952cbe2a286abdc1db653231cd0b3a",
-   "vu": "2026-12-07"
+   "sha256_texte": "319711b85503ddbc7b4d5320a00169dd5985b54a3ab86c155792fbf296ef45b4",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/former-tous-enseignants-ia": {
-   "sha256_texte": "18bc81eb346de7d1106c5859d40f1b21f45d06fde550f86b75eec7a47f975d42",
-   "vu": "2026-12-07"
+   "sha256_texte": "807c4c5ed16355c385863ff02ad2e31e1f74ea72cc3753b05be117c520338c77",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe": {
-   "sha256_texte": "685b8be729fff3f86141ee3beae5d64cc87d3c4c9d40694f1123938687b89d3e",
-   "vu": "2026-12-07"
+   "sha256_texte": "0f8b44daded6ff7f16771399e0a8a92842b57b6619586da6613bf52212440e22",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college": {
-   "sha256_texte": "aa59b3ab14a29f9b074d00566a637d8d2c791d3020c7fd789ae4e868a4e36370",
-   "vu": "2026-12-07"
+   "sha256_texte": "a8b4516e060e10fdefae6560797ae5f50051bd9f266a2c4d175679abb899e1ce",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/ia-savoirs-fondamentaux": {
-   "sha256_texte": "85278b8671f82e97b8fbb293ad6e32e28d17f6ac06d970b84a4fc478cd09d05a",
-   "vu": "2026-12-07"
+   "sha256_texte": "6c201c7fc150b6657b30e26e48505dcdc7a9796de89de7c7761e4d8dcc4969cd",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/ia-traitement-judiciaire": {
-   "sha256_texte": "41194d29ddfa9a0d4a28be365795a59448f20462a3f82f4a589ff3fafc65931f",
-   "vu": "2026-12-07"
+   "sha256_texte": "c2028930e90b52d918f7608319e17a23b22c0af104534d76d9a30d8c82bc9537",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points": {
-   "sha256_texte": "77790cf68f75f1a221978504e64b09bf72dbde5fd527de3b0fbe812acf8fca25",
-   "vu": "2026-12-07"
+   "sha256_texte": "8d82c0df7e8ed967e56cb3bef9a9ec38d0c6f9723d37401a7ca6b9d0fb502740",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/imprescriptibilite-crimes-sexuels-mineurs": {
-   "sha256_texte": "fd26a4f980bdef6ffc5d732bf35458ca56949edaf0878be132cb80e9e150efd2",
-   "vu": "2026-12-07"
+   "sha256_texte": "bd2c966e6bb94b7182dd313316715ab8302063ff809fb839405e91d4a0616e5d",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/interconnecter-fichiers": {
-   "sha256_texte": "f91007d567ec609668e68bb6ce19d3dafc6f2a31eed248a2b8ba9fef8434bbc5",
-   "vu": "2026-12-07"
+   "sha256_texte": "c7ed9b65f0dc4a90f3349c668e59d9fa6a24d8c41f59d86cb86cb156a445e2b6",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/interessement-petites-structures": {
-   "sha256_texte": "599c0c4bbf369289dfca19f01dc2949cac879faccd70c9a96ee731a67d7e6e50",
-   "vu": "2026-12-07"
+   "sha256_texte": "a8e59df196d76b0a652a5aa455b0f0bb9671e4bae8ac01c8eef946a7519c1db4",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite": {
-   "sha256_texte": "db61e09ab25843b568801b43e6f295a5aa8973c9627bd5cc00d6e4ebfc11c789",
-   "vu": "2026-12-07"
+   "sha256_texte": "7913524d79c9936b7b2e3760b71e44db4421e7876f50cea6901de31e2a4a50df",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle": {
-   "sha256_texte": "96f7d7827e384add7b2c13dd8a16191ba0bcadb45c89d865574f7a66ef353df2",
-   "vu": "2026-12-07"
+   "sha256_texte": "e2723c3a9f04fc4a8b0b711fee7cef65ea54071e0fb460d9c050c749ceb8b142",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027": {
-   "sha256_texte": "35c56c0d179068d48c254af3b0e390cefd82593079d5224e1db517b86017e285",
-   "vu": "2026-12-07"
+   "sha256_texte": "9281381ea80abc9d5779f87f60da9e6454c96bc58ce5d655fd8c63f93cff83b7",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale": {
-   "sha256_texte": "d703cf487d42d60059807c706917b942ec4701eaa9aaf2a4ff4fe31a67519725",
-   "vu": "2026-12-07"
+   "sha256_texte": "e40cf4c44d54e3a1f2159903bebb1326a022e5d6be395ccc14bc3b17adbf3406",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant": {
-   "sha256_texte": "687f1f48c08331098c24eee82734a1b480eaa19e9130dc9676c9001202fb2502",
-   "vu": "2026-12-07"
+   "sha256_texte": "272694e6a9cf73b2d092f7beb7994e5aab99626625e36b14f9583601e15fc0be",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/methode-singapour": {
-   "sha256_texte": "26f606286544c2d8d1b1b970e93d331a8caba6a0579e108a19e46cf444b8c926",
-   "vu": "2026-12-07"
+   "sha256_texte": "4015c85b926ccbe0017c29162ccd6a67b231e5e6db9e37d0cd5c0a6d274229eb",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/ministere-de-l-eau": {
-   "sha256_texte": "36a32c37d84fa64a20302f713c0dd86263e577a9b5a34c17327d401b4c483f59",
-   "vu": "2026-12-07"
+   "sha256_texte": "d8bfd6756ea7da7c4dbd763fdabc490efd517f0039916cba4990fc3f3af2d9bb",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/pac-moyens-renforces": {
-   "sha256_texte": "861c1e1a10bd4ae582cbd62a90bdbdd8daaca2df5d21408f5e0ed4b2d067ba45",
-   "vu": "2026-12-07"
+   "sha256_texte": "98e792b9d2ce818ef64b0961eca38edf0787b022be7d8a8a9b4e6ba65e49959a",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/parcours-separation-simplifie": {
-   "sha256_texte": "facfb8242cf5e1b1855b4eb840a02ec557827b05d6501d72f3b06f693479c908",
-   "vu": "2026-12-07"
+   "sha256_texte": "0df286e0af39471af9739813dbe008af7c784ba8275a188234dcc612fe12b25b",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/parquet-national-pedocriminalite": {
-   "sha256_texte": "0dab2e3b6421d64f4ac6f52dfd334a7a975971ba5532b6f41c177ee96cfe61ab",
-   "vu": "2026-12-07"
+   "sha256_texte": "0c41870e649c772a580edd127718bdd1a3cc2ea1e17e75006e2877b5e4cfbce7",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs": {
-   "sha256_texte": "b41f4419617872c38fc60500b4004ae17301ac0a8fd9b56ba99fadcf54ca6b35",
-   "vu": "2026-12-07"
+   "sha256_texte": "742a716d6f3ce3d74c4bb89c72842b7baa963e698f71d5ba89c0a0b5ec4ae3f7",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures": {
-   "sha256_texte": "d5a21fad3f8a1dd5533efc3bd437bcae0857b907c3032dc4bcee0c4697344234",
-   "vu": "2026-12-07"
+   "sha256_texte": "07ce844d2a1036df7927c83b2f1d0ebcd5d3cc3ecad2c930673248f23baa733e",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant": {
-   "sha256_texte": "40656a60b57bcc38d36a4e3e46a973cf412b4963cda5658aad23b3e3dde1ea34",
-   "vu": "2026-12-07"
+   "sha256_texte": "0160a94d4ae3e00a3bb768e0fcc672906b7d9b1c164e36f277d7ae0d5b8051cc",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/plan-france-2040": {
-   "sha256_texte": "173aa2c9e90bb10bd034c240bbf4e56433b198f1d6e1a07242eb889485e053ca",
-   "vu": "2026-12-07"
+   "sha256_texte": "20c6e43cfef9acb20148cf1854bf10d77f5f23c53f96895634698b00d1b50dc4",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/plan-messmer-2": {
-   "sha256_texte": "49c5cfcd499251392a070e4e0462c48f872e6af141ada6eb8c3bd0076103f0c4",
-   "vu": "2026-12-07"
+   "sha256_texte": "78b5fc88179e489b62a446cedb1e7cd6881f4c7033b19aced4995613eb8874a9",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/plan-voltaire-esprit-critique": {
-   "sha256_texte": "475169e419c5c8032295d8d96cb5663872c2d40e29c87cb30523179ed4f5811e",
-   "vu": "2026-12-07"
+   "sha256_texte": "2d1cfaa7436f196e3dff5cfd7fcfd295ee5d01a39eae6ee5876808a233ac0847",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune": {
-   "sha256_texte": "9ce71a2da681072e9c3a3dbd204c5223a2a869cb8d21743db322832805d7789b",
-   "vu": "2026-12-07"
+   "sha256_texte": "0ac4f6a8deb5694593003884efd9719f342cb18b44deef9aaae21496d977be3a",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/preference-europeenne-defense": {
-   "sha256_texte": "85715e5b88d0d03694b96002cf6ad23360864f45344dd40a83cab5b6d75394dc",
-   "vu": "2026-12-07"
+   "sha256_texte": "4ff93fff791a0f4962af73c6b6bea22816d0d5d5cf4855426c7865da94a2bf03",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/premiers-actes-quarante-huit-heures": {
-   "sha256_texte": "52d792970ddf5b1c13cc604fae12e69c19a0b5bfef39addcb61d1cb243d9985b",
-   "vu": "2026-12-07"
+   "sha256_texte": "4290d89a3c109dcc3637f6ae8a5f594b3e01153c4cdf88b1527a52b338ae3975",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles": {
-   "sha256_texte": "0bee341587c9a651860dd016d42364350a8d7c1398929ad6fae490df5ad66a49",
-   "vu": "2026-12-07"
+   "sha256_texte": "301525277da4a9d55347550a979f3b306ba73b24c53ed1d919b670b9f4c44bf1",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/procedures-mineurs-trois-mois": {
-   "sha256_texte": "4244d4d019b88027cb77d734ed97619451600b2934bd0f3fb6f6183315344c6d",
-   "vu": "2026-12-07"
+   "sha256_texte": "dc87464b39d9936e5b0d46a39c025f067f73fd7db3832c72fd15a4952e77e8d8",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne": {
-   "sha256_texte": "5ed1bed9ab2da24d8b62b3a9078151d98523d7c93d4ef6e4416861d30edf290d",
-   "vu": "2026-12-07"
+   "sha256_texte": "6fc4e09a66287aebf8e7648caffa6f001f745a16a95263d2df77261ceb6e030f",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie": {
-   "sha256_texte": "69a6ceb02d88cfd6d4010c0217b55a8403ee0d4bf7a42a0b61e9599a76b01e7f",
-   "vu": "2026-12-07"
+   "sha256_texte": "3f3d0105a11fbad766408182e2aa0af2c877f9bddb9e573546f3fad1fd1c8b05",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises": {
-   "sha256_texte": "e9782fc13cd1bff4475240d17d895581bacb46422ccf897370a3c4a6d42b7f0e",
-   "vu": "2026-12-07"
+   "sha256_texte": "ca9c8c4b7b30d43929401ca50406cdd12407fbbd14cb62c46a1a2f2a12c9f159",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/referendums-locaux-facilites": {
-   "sha256_texte": "18e0ac80d860332da1f0dc9a379a18e1908374d1c1bd3e86ccd9c79d2d720845",
-   "vu": "2026-12-07"
+   "sha256_texte": "26d957e1c41b12aeb72a307e515d08b883e30a7e36179449419a830dcd796125",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards": {
-   "sha256_texte": "caae9db3fd848da4744dacefd8d34fcb755d00498db3abe6ac2600fc4cc23981",
-   "vu": "2026-12-07"
+   "sha256_texte": "d956dc76236255babb1ece8dcf4c2899cf5e01a22ace22064f3745b9908596c3",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions": {
-   "sha256_texte": "57025314a95498ba2f56df1345cfc722c3f2158dcf799a36d0f65bd26217b6a9",
-   "vu": "2026-12-07"
+   "sha256_texte": "24c440b829024fc5ee3bacb75b36f9746d12d87bccbf75b48f2c27bbbcfd0126",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/refuser-mercosur": {
-   "sha256_texte": "fdbaef225da1291fa2b4dc4b84dc4f5e9092fb503106931c9a2f9542d7534740",
-   "vu": "2026-12-07"
+   "sha256_texte": "d53871ae623b9a86e8220ef09aba8dfa53a8ebe5861313e42356fb79aed7aa11",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/remplacement-enseignants-absents": {
-   "sha256_texte": "cf9c2810d4fcb089577104edf8d1fc880afadcbc46eca3348365355dcc33ff59",
-   "vu": "2026-12-07"
+   "sha256_texte": "de9e356acca5ba76dc1741c36accec490e5a2ff41533f7f3d88ceaa805298393",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/renseignement-ofmin": {
-   "sha256_texte": "0356ac3de71b6f93c75c255e2ec874ea56eb8137dc8daffd407ba150b37e5e19",
-   "vu": "2026-12-07"
+   "sha256_texte": "e99b6a00d2f98869451861ee7df8bcb1e0295093a18698b2bbc53fbf1de8711a",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/reparer-cinq-cents-reseaux-eau": {
-   "sha256_texte": "c1e4be23a28e9771ac84d5b26f986430e8d25d93370140da09734d6c5dd47afa",
-   "vu": "2026-12-07"
+   "sha256_texte": "f00b3fd12bee42aba1001f344f8a654dd1da929be0cf8159e4ec02ab46557687",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/reponse-subvention-quatre-vingt-dix-jours": {
-   "sha256_texte": "83737cef29d81532c24901324eb74ab4b9d2f6048793be8b4183f5d84dd0fa03",
-   "vu": "2026-12-07"
+   "sha256_texte": "34e6f72ca4d69c4e931786429494942a22b4b83ac5fab1a2bc84c928779b656e",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/retablir-redoublement": {
-   "sha256_texte": "112b16cf14a5eb73de3b1960a002d9e6782722a2a3def8effa9482cdc8754957",
-   "vu": "2026-12-07"
+   "sha256_texte": "4e584817e998e65c3ddadee97f578625d5bfca996f16cdd8b0aa6cb246f7f7ea",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs": {
-   "sha256_texte": "9b08d2aeee4311743ce6a8fdc245e8259db8fc43076a789310f0d29285bfbda5",
-   "vu": "2026-12-07"
+   "sha256_texte": "e3061a4e4304bb2eda0efdee47663adfa264815b4d84f1ad47d4b26ba5105216",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques": {
-   "sha256_texte": "7a29efd79ac2ed5a94773160967bd39847b0348cfbed9a9e626f6ec6303f01da",
-   "vu": "2026-12-07"
+   "sha256_texte": "95a097f025bc0d8d3d8649d9df1c7ea74a272adae433a7be6570ab9a442eeaa6",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite": {
-   "sha256_texte": "be221a84cc8248aeb43e0cd278057591071abc274ccb7c23cdd1538832f980dd",
-   "vu": "2026-12-07"
+   "sha256_texte": "f2f32342b88a9afaf1b0657f3522f174fb8149b0fbe1b907c55793d9b46ea05d",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/statut-auto-tpe": {
-   "sha256_texte": "f23d2918529d38b53511a7e77009d5627d02ec03765a70821b3660c721ad752c",
-   "vu": "2026-12-07"
+   "sha256_texte": "361772c36a5af654938f74988a8b5aadb33e62790843aa6f0522cbf63f7cad9e",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi": {
-   "sha256_texte": "ccf67a9a4551ae437ad83831ffa3c2a94774af7c299d5dc41a944c98336c6fb8",
-   "vu": "2026-12-07"
+   "sha256_texte": "57f97ed1f74cf0191a98358081786e03545a487ebb2b1ec0e5f70e70b71bf2aa",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers": {
-   "sha256_texte": "5370582f829f5ff9436bfcf83cf834a11f4c7a9f39743282702f26dea3c2a534",
-   "vu": "2026-12-07"
+   "sha256_texte": "c0f6adced662e90a1ad18331acdb0096a1e7049e8495e5d022d22d8cd1461964",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/tu-casses-tu-repares": {
-   "sha256_texte": "1d4683dbfd4333e72cddf38bf6f1295d96c0410f119a482e4030fff7795f7a62",
-   "vu": "2026-12-07"
+   "sha256_texte": "90f37a84e15a14ecd0c670dfd0b0d8d0533957867370c93665572b5cd4b4dca3",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/tuteur-numerique-souverain": {
-   "sha256_texte": "420ba7b07faf41cd8caa7d3d1595e3801ae4d06055c2cd7b5a5a9582643ea115",
-   "vu": "2026-12-07"
+   "sha256_texte": "0285222c5965303dafa62a24bf503efe617e2536927db29ac2e189d1f3a5ec5c",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/un-seul-ministre-education": {
-   "sha256_texte": "79341447c8d90420bada7fd91a5510c529c02bfba48a1839d3f1191150b743e6",
-   "vu": "2026-12-07"
+   "sha256_texte": "b2fc2bcaac01b23aa11f7a7ae656d156c5bf5bc7212b77e5f798bc64d829d5dd",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia": {
-   "sha256_texte": "253cafb08f061338e4ea08c8bcbc50abba14d1a9dd23c7ee722f90146a5a6135",
-   "vu": "2026-12-07"
+   "sha256_texte": "b2ff9408c1dbf7eda75e591d3da316d909d3a21688688afc2edcffc09c7ba4f8",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/thematiques/agriculture": {
-   "sha256_texte": "2af4d907d6a9cbe08ae42a65c51f1a07721e62ca7fde3c5003ce5236d65b11e1",
-   "vu": "2026-12-07"
+   "sha256_texte": "a28c6d0004a88cfe6ed0f9143806d8afa6a5a3e2de8a6cd464afbe4dd34bb7f3",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/thematiques/defense": {
-   "sha256_texte": "7c8c7d58098027e7d575b69149a4b491b8b46db1f66e5d458fbcb38a3a02f7d1",
-   "vu": "2026-12-07"
+   "sha256_texte": "50c19b871e06560892087426cfce9f2e7b50bb0de3609bce7d617041bd6ceb77",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/thematiques/sante": {
-   "sha256_texte": "076769c89811f98fd8cb97858fc2c51b40744622edd8baeb9e522418c4215010",
-   "vu": "2026-12-07"
+   "sha256_texte": "d933f245322a7e2c2715afee2b40566277370bbcf6903edd8312e1bb4795eb78",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/thematiques/simplification": {
-   "sha256_texte": "410eec89be9cfbc3cd228e730046c6dfa9fe1f2ba19a5d016a8925414df49b1d",
-   "vu": "2026-12-07"
+   "sha256_texte": "ae919830af70f915e6c9590f1c843ef59aeac50a73744cf07b5b161428d7f15f",
+   "vu": "2026-12-14"
   },
   "https://attalpresident.fr/programme/travail-salaires": {
-   "sha256_texte": "33629875beaa97c9b383caf8d6afe515df037332e37397cbd57ef578371d6300",
-   "vu": "2026-12-07"
+   "sha256_texte": "61e6d31cb7c7dd52569f21d5196e0901fc4dd9c94a71304ff3f28c85b9304b8a",
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-1/": {
    "sha256_texte": "dbe63870ef82893c261742b2bd48192064fd1c79c0d41ac6409b016d47b7ee6b",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-10/": {
    "sha256_texte": "ba365509f6a8ebf632d6938104f52f0035486b89d79f1aa11583bf0f0c247f06",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-11/": {
    "sha256_texte": "478a7c7fee485e833200dca8669f6d599a0ece6d9021cd3fbfee72865e6237fd",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-2/": {
    "sha256_texte": "e0cc40cba550d1fa286a4496c8dfe37be156f6afaf296651a41c2a7e66dabf7d",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-3/": {
    "sha256_texte": "3bb790cbf658dcd67feff43f518435836e529c15605e3f8e0ae45152b80ccae9",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-4/": {
    "sha256_texte": "6c9ee4f34d8825ca46a081bc5998fef189845ec371acd9822c2ba0b320dc194c",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-5/": {
    "sha256_texte": "b5dc9a42cc12ba9fc4095a594a7f19484226593fd2cde483d83339bd730883ab",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-6/": {
    "sha256_texte": "b8be25d1ce73eedfa398fe5aa41244220288aced7199b269cb8d2163de2a2903",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-7/": {
    "sha256_texte": "f5d9c093f3209175f920ae19f1c607aece133e9c88040bb71ea774249a64bf3d",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-8/": {
    "sha256_texte": "1fe87d0a2b5ac6bf5f976ff1922e2d50b4bc89172dd82641f6cf769500863b58",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/chapitre/partie-9/": {
    "sha256_texte": "10a62ebf3de37949b607d4539902e2f567e4bbbb770c314fbb8bf5e5885729a2",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/": {
    "sha256_texte": "632e12bf394f39a37397df15ed2751daa86e1b633205775c6111b09f5260cbda",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/les-5-refondations/": {
    "sha256_texte": "feb8e85c1a1da74d5a66af0495759737cb9e627a46825536064a236c47b07114",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/les-5-refondations/refondation-democratique-territoriale/": {
    "sha256_texte": "e1b7581c821bacc9c343cbada163ddc099598952caeae8f3cfddf37f856932c8",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/les-5-refondations/refondation-energie/": {
    "sha256_texte": "2e2d34d9854266c56b010f04ae7ebfc490fbfe1010f2130b89daff3e7c9d762c",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/": {
    "sha256_texte": "07b35c7510d40c12c0c34a2239aed84733cad4337409bd1032858a070b9723be",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/": {
    "sha256_texte": "6f2e436fce6f13e70feca89710a0e6befd29ef89bdc9bb1cf06eed0d39d65af0",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/": {
    "sha256_texte": "9fc7230548d1818aa7644b239b284b6d65d7edd8cb851eb0f95a104d6a025d56",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://benoitmathieu2027.fr/programme": {
-   "sha256_texte": "8820d6619764507d18dade23920e76cb8f640ba4e604e10440afc8ef66f78c26",
-   "vu": "2026-12-07"
+   "sha256_texte": "ae1f258fce132053993329e5f32cee0a9a8de555176042cbc70156b297600d79",
+   "vu": "2026-12-14"
+  },
+  "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027": {
+   "sha256_texte": "400c8fe5f2708b6d7cc2c5572d0934325a89f0fdbb704bb014a835d6e0f733ad",
+   "vu": "2026-12-14"
   },
   "https://melenchon2027.fr/programme/decouvrir/": {
    "sha256_texte": "a529ae6f2fad163c9bbb1b01f0535c315761f241dde5b26aa0bfb7bb2db80cf2",
@@ -638,239 +642,239 @@
   },
   "https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/": {
    "sha256_texte": "d68f62b7016fc8b70a9d6967e2c2049848eaf08e4bf25d0c8ad6f0aa59f2d577",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/face-a-la-crise-du-logement/": {
    "sha256_texte": "4107a9383da69ced78de202e0a2a986f81d66509652efb2253cf8827c77b6f38",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/notre-programme/": {
    "sha256_texte": "cc54b5d54b4a8b5fe583bc5a3d45aa561639740cbdef52ceca07172a5211d8d3",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/plan-data-centers/": {
    "sha256_texte": "e48dd42b8380ec025deaa5cf4577e753c3f36207c7ef146fd0d5f1abe1fb51ed",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/plan-de-redressement/": {
    "sha256_texte": "5f55bf836234dc9c13709b6b4836af8344e6c75b8602ee8f7505f0ed13212fef",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/plan-urgence-climat/": {
    "sha256_texte": "764edb03742b324d976238ee3bd8655fe6d730e5e9e60a900ed432522ff1466d",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/": {
    "sha256_texte": "595fff228fc2e023a2a2551be25db4cbaf7f9010e450a4591d6fe4e592addad3",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/": {
    "sha256_texte": "dfc294cd06f940be79c1e1861892074c7325673aba40c38193d76648ef809022",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/separation-argent-etat/": {
    "sha256_texte": "9fa61037914d6611c5bf633944e72c5a73b95ba61da6154ac00348cbcb2ecaab",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/statut-travailleurs-essentiels/": {
    "sha256_texte": "4ef92937d46542308cedc64fb1e7dd075f9da45facaecda7e84cfe6df019db93",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/temps-loisirs/": {
    "sha256_texte": "d8fc8a895098ba13a3bad3d45eebcc261e35d31012d9d5dc707ec8784f53c1e2",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://nouspresident.fr/travaillisme-ecologique/": {
    "sha256_texte": "227737ea093808143c5da8e71b4f62febff399fda8ed1a63fe9f1c2080e50041",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://trajectoire2027.fr/programme": {
    "sha256_texte": "1f19207fad71e086846520554534b2acec02214594502cd6436124989a355558",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/notre-projet/": {
    "sha256_texte": "ae331ea72a8b6f9b1509305d8aa9a4f9a4ced6f65fe5175ab8694c3681d30d98",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/affaires-etrangeres/": {
    "sha256_texte": "a02d33c2912654652e308ef9d90950d87afbcb4375c60a8b468e9873ce187853",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/affaires-europeennes/": {
    "sha256_texte": "df865c603d6adca05d395d089cd42ac589da2f937bde3562aa2dff045d49761b",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/agriculture/": {
    "sha256_texte": "461c647d62d1216f23ff9fd669a1480d267c955d9a9a3a46a580d5cfec9cdb4d",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/bien-etre-animal/": {
    "sha256_texte": "cf8233788db803872f6bb5f0b63e3ca67f96bbc7d5f2f896fca342ad75cf5115",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/": {
    "sha256_texte": "8787bee0af07ee9b8b77aab8dac25f7dfc13840dfaa87fd9786174fa7f5e5eef",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/culture-patrimoine/": {
    "sha256_texte": "0fca442f3b3aa1b4f1d4b80b8ad738aa547186362280aab48d43879196d3f922",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/defense/": {
    "sha256_texte": "2aa9f140f4df17189b7b0ed66d914131748039d1166f5eeab5ed6cb0e26a612a",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/dependance-fin-de-vie/": {
    "sha256_texte": "067882cec3919f224ce888ea44cb7652a9620aee801d0793ff8bfcfa434105f8",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/economie-travail/": {
    "sha256_texte": "a05331e3c66148942da5dac8d7e3c088e36f54545dba3be9bc5af696a435b959",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/enseignement-superieur/": {
    "sha256_texte": "76960876b2a953f4cf564b1c7b73f7b6c74d2acad722b3a8ab95f0c549e28b79",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/environnement-energie/": {
    "sha256_texte": "064e570c4bb722237c250559d9edb9c65be2b5fdb934c5531c11417b456ca9a7",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/": {
    "sha256_texte": "61c851e855944ef7ed76c2737e088e1c73ef5f7d011521d568ec82a28c48116f",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/famille/": {
    "sha256_texte": "eb364c36c351761de84df7f1d50147fcdd9fd4dfcba5820be625d009f526809d",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/francais-de-l-etranger/": {
    "sha256_texte": "59079d56d1557b52c06107f130232d9a3f738c83bb45a9baef89ad37ed4c4ca0",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/grand-partenariat-entre-la-france-et-l-afrique/": {
    "sha256_texte": "7ced16bb977ba6ac7a60f5308235676d078b9faf3b8611c93f7f023a0abbecce",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/handicap/": {
    "sha256_texte": "9697a7a0529fca44d4b96fa9d804219671ea948a6844a71917a04b9b1a3626e9",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/immigration-et-assimilation/": {
    "sha256_texte": "1bb55928d715f051eb87dfb656175b3f59c48f9607cad353c124503b4f1a93f0",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/instruction-publique/": {
    "sha256_texte": "d79f5c6f9985f3d2df38a6cb67b10bee2211c6a93262c83cb74c1e6f04e2cd92",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/intelligence-artificielle/": {
    "sha256_texte": "b72063362431842b2898d5aeece8ef3b2b0b1c0c2135eaff71de39f17ca8d46f",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/justice/": {
    "sha256_texte": "9fea76352e22bbdd02a7909aa8bce0473fbd0a4fc8ecd206e42c174a0f9f9fd7",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/logement/": {
    "sha256_texte": "b3750b895e658af3f6868731bc927d1015b0b398bd109f3a7640ca7a33e83015",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/outre-mer/": {
    "sha256_texte": "64459dd450aedbdef55d2bd99d94130684282b1c36227c50af6367702eed2181",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/politique-mer/": {
    "sha256_texte": "93ecb06fb98546905e91e6365a19afeba67cae9f631d7dc460a5a774c1722c2e",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/produire-en-france/": {
    "sha256_texte": "8873bb6244aeaeccd4e64c70ceec7a326e4ea2bf532751bf28767f58e4568431",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/": {
    "sha256_texte": "7d96e55c5c67123a48a0851b23243ce182959f2ce052e88c6fdb8b2e6e30f469",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/retraites/": {
    "sha256_texte": "d7abfd12b19cd857833c78a05b94d6334c6dae21ae526fd8e76691f03d857943",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/sante/": {
    "sha256_texte": "ecb7e889f8255afe7a62fd769b69ba25efeff8aa330cc86dde92b45e97c532a7",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/": {
    "sha256_texte": "f3bb3acbd458ab0a390b9263be67a28178b6177be0a65606130b1aa692bf9b52",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/securite/": {
    "sha256_texte": "866cb047a09a8b2203bf43c3e2922fa27dabdb2c600220f462e8a824aa0c45ae",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/sport-associations/": {
    "sha256_texte": "0614887f32ce39276800fab4825f6514e66b31028e480ce2f41cc6bc483c0bbc",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/tourisme/": {
    "sha256_texte": "1bb6774b305dfe46207bb5c2bad714eacb45d521459dc115c0aa53cfe429554f",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.debout-la-france.fr/projet/transport-automobilistes/": {
    "sha256_texte": "725872f75430fa2cfb055e51b30bf8184a9bd0c28d92e8ed1fcd9c80a0c80777",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants": {
    "sha256_texte": "6f54387fc4193219b2f0e68fcf646c2498f566dafcdf45e6a0b4b375c02b6278",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante": {
    "sha256_texte": "6f54387fc4193219b2f0e68fcf646c2498f566dafcdf45e6a0b4b375c02b6278",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere": {
    "sha256_texte": "6f54387fc4193219b2f0e68fcf646c2498f566dafcdf45e6a0b4b375c02b6278",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure": {
    "sha256_texte": "6f54387fc4193219b2f0e68fcf646c2498f566dafcdf45e6a0b4b375c02b6278",
-   "vu": "2026-12-07"
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-   "sha256_texte": "6cdc82ee495e8cd2bdc3f30af4bf811717ed51e60cd780151a0831f2cf841e85",
-   "vu": "2026-12-07"
+   "sha256_texte": "766648e59fafdbae096b424a4aca3337f586cd24f110a134099fbd890ffc0ff8",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/agriculture/": {
-   "sha256_texte": "785709e3c31ba114b6be8fdd1f549dd2f44659cf4e8b703e7a3a68dec7f13f4f",
-   "vu": "2026-12-07"
+   "sha256_texte": "2204b7872b78be2e920e774d16de60eb6e1587c18bb8c5b4ce277f24754b8998",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/education/": {
-   "sha256_texte": "771b74a0e2fdcd3e84100f83522bb71cb6ce87c519c6258a97500bb3f6089246",
-   "vu": "2026-12-07"
+   "sha256_texte": "24b5590f69c2dbe97d02064d191cc098948a70095f90fe7ffb2eec8883240478",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/": {
-   "sha256_texte": "d18000918c099d20b0ee3209aa45441ed875f9dbdd187751ac64469e16a77c17",
-   "vu": "2026-12-07"
+   "sha256_texte": "cf9a5db5364374aeef3f44aa27d4cb02298248115e13455cb7978d00597eba4e",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/": {
-   "sha256_texte": "d132fea8d688a4aa33e51ecd0ce5dcf484c28d06d14ad3882f1367a96bb3bb89",
-   "vu": "2026-12-07"
+   "sha256_texte": "72cb2e19f76ded8bc1fc8e5fb0bbdcf0bb2098d378bda41f13fc9c960ed1b767",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/immigration/": {
-   "sha256_texte": "a130090b1054d39f46e18105e7db827b8d783d846fbf8a27a313aa0c6cee9220",
-   "vu": "2026-12-07"
+   "sha256_texte": "1ad1b843a0aba00aad6894838fcbb25265f9f98a73f6a007555e6a45a9256a25",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/": {
-   "sha256_texte": "af8a7d8c3fdfa6f0d6bcb0ecaaf8436b62037a72f4380917925a3e1eafccf59e",
-   "vu": "2026-12-07"
+   "sha256_texte": "4e567c81439056ec006473821230858381c43e0d44a25a73409025a5932ac9d7",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/sante/": {
-   "sha256_texte": "b3243e551cff2c166df14072705b72d4efeb6205abd631c2b4c25c633e5b3d04",
-   "vu": "2026-12-07"
+   "sha256_texte": "e6b8dbfdb20e8737fec20cc881cdd7f6f6da457fd909f023f34beda47a17cf2a",
+   "vu": "2026-12-14"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/securite/": {
-   "sha256_texte": "4be0af9bbca6d9dd157661efbf19c14b7fe7d09f96f984d8b26061148bd39ad8",
-   "vu": "2026-12-07"
+   "sha256_texte": "84c310e52ae0fd589b16e99e15989c29de0cc6dfb57cb28b38c3c91937024079",
+   "vu": "2026-12-14"
   }
  },
  "sans_programme": {
